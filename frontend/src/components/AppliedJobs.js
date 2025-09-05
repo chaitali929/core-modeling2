@@ -4,7 +4,7 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 import "../styles/AppliedJobs.css";
 
-const backendURL = "http://localhost:5000";
+const backendURL = "https://coremodeling.onrender.com";
 
 const AppliedJobs = () => {
   const [appliedJobs, setAppliedJobs] = useState([]);
